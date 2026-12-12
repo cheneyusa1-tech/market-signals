@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-11 11:40 UTC",
+  "updated_at": "2026-12-12 11:55 UTC",
   "indices": {
     "SPY": {
       "name": "标普500 S&P 500",
-      "date": "2026-12-10",
-      "price": 703.5,
-      "ma20": 727.88,
-      "ma50": 750.09,
-      "vix": 26.2,
-      "ret_5d": -4.83,
-      "ret_21d": -6.19,
+      "date": "2026-12-11",
+      "price": 705.29,
+      "ma20": 725.29,
+      "ma50": 748.92,
+      "vix": 23.2,
+      "ret_5d": -3.13,
+      "ret_21d": -7.18,
       "signal_fast": 0,
       "signal_slow": 0,
       "conditions": {
@@ -121,11 +121,11 @@
           {
             "year": 2026,
             "strategy": 7.0,
-            "benchmark": 4.0,
-            "alpha": 3.0
+            "benchmark": 4.2,
+            "alpha": 2.7
           }
         ],
-        "cum_alpha": -52.4,
+        "cum_alpha": -52.5,
         "cagr": 8.5,
         "bench_cagr": 13.4,
         "mdd": -13.1,
@@ -234,12 +234,12 @@
           {
             "year": 2026,
             "strategy": 10.1,
-            "benchmark": 4.0,
-            "alpha": 6.1
+            "benchmark": 4.2,
+            "alpha": 5.8
           }
         ],
         "cum_alpha": -62.1,
-        "cagr": 7.1,
+        "cagr": 7.0,
         "bench_cagr": 13.4,
         "mdd": -20.5,
         "bench_mdd": -33.7,
@@ -249,13 +249,13 @@
     },
     "QQQ": {
       "name": "纳斯达克 Nasdaq 100",
-      "date": "2026-12-10",
-      "price": 632.6,
-      "ma20": 653.75,
-      "ma50": 690.73,
-      "vix": 26.2,
-      "ret_5d": -5.89,
-      "ret_21d": -6.25,
+      "date": "2026-12-11",
+      "price": 640.57,
+      "ma20": 651.37,
+      "ma50": 688.7,
+      "vix": 23.2,
+      "ret_5d": -2.11,
+      "ret_21d": -7.21,
       "signal_fast": 0,
       "signal_slow": 0,
       "conditions": {
@@ -367,13 +367,13 @@
           {
             "year": 2026,
             "strategy": 15.7,
-            "benchmark": 3.3,
-            "alpha": 12.4
+            "benchmark": 4.6,
+            "alpha": 11.1
           }
         ],
-        "cum_alpha": -77.3,
+        "cum_alpha": -77.6,
         "cagr": 7.8,
-        "bench_cagr": 17.7,
+        "bench_cagr": 17.8,
         "mdd": -29.6,
         "bench_mdd": -35.1,
         "sharpe": 0.76,
@@ -480,13 +480,13 @@
           {
             "year": 2026,
             "strategy": 12.8,
-            "benchmark": 3.3,
-            "alpha": 9.4
+            "benchmark": 4.6,
+            "alpha": 8.1
           }
         ],
-        "cum_alpha": -74.2,
+        "cum_alpha": -74.5,
         "cagr": 8.6,
-        "bench_cagr": 17.7,
+        "bench_cagr": 17.8,
         "mdd": -21.3,
         "bench_mdd": -35.1,
         "sharpe": 0.76,
@@ -495,13 +495,13 @@
     },
     "DIA": {
       "name": "道琼斯 Dow Jones",
-      "date": "2026-12-10",
-      "price": 491.58,
-      "ma20": 505.14,
-      "ma50": 513.12,
-      "vix": 26.2,
-      "ret_5d": -3.94,
-      "ret_21d": -5.67,
+      "date": "2026-12-11",
+      "price": 490.21,
+      "ma20": 503.56,
+      "ma50": 512.77,
+      "vix": 23.2,
+      "ret_5d": -3.42,
+      "ret_21d": -6.42,
       "signal_fast": 0,
       "signal_slow": 0,
       "conditions": {
@@ -613,11 +613,11 @@
           {
             "year": 2026,
             "strategy": 0.6,
-            "benchmark": 3.5,
-            "alpha": -2.9
+            "benchmark": 3.3,
+            "alpha": -2.6
           }
         ],
-        "cum_alpha": -62.8,
+        "cum_alpha": -62.7,
         "cagr": 5.5,
         "bench_cagr": 11.8,
         "mdd": -14.8,
@@ -726,11 +726,11 @@
           {
             "year": 2026,
             "strategy": 3.6,
-            "benchmark": 3.5,
-            "alpha": 0.0
+            "benchmark": 3.3,
+            "alpha": 0.3
           }
         ],
-        "cum_alpha": -67.1,
+        "cum_alpha": -67.0,
         "cagr": 4.7,
         "bench_cagr": 11.8,
         "mdd": -18.5,
