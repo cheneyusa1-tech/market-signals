@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-12 11:55 UTC",
+  "updated_at": "2026-12-15 16:07 UTC",
   "indices": {
     "SPY": {
       "name": "标普500 S&P 500",
-      "date": "2026-12-11",
-      "price": 705.29,
-      "ma20": 725.29,
-      "ma50": 748.92,
-      "vix": 23.2,
-      "ret_5d": -3.13,
-      "ret_21d": -7.18,
+      "date": "2026-12-15",
+      "price": 695.62,
+      "ma20": 720.23,
+      "ma50": 745.89,
+      "vix": 25.2,
+      "ret_5d": -3.97,
+      "ret_21d": -7.79,
       "signal_fast": 0,
       "signal_slow": 0,
       "conditions": {
@@ -121,13 +121,13 @@
           {
             "year": 2026,
             "strategy": 7.0,
-            "benchmark": 4.2,
-            "alpha": 2.7
+            "benchmark": 2.8,
+            "alpha": 4.2
           }
         ],
-        "cum_alpha": -52.5,
+        "cum_alpha": -51.8,
         "cagr": 8.5,
-        "bench_cagr": 13.4,
+        "bench_cagr": 13.3,
         "mdd": -13.1,
         "bench_mdd": -33.7,
         "sharpe": 0.97,
@@ -234,13 +234,13 @@
           {
             "year": 2026,
             "strategy": 10.1,
-            "benchmark": 4.2,
-            "alpha": 5.8
+            "benchmark": 2.8,
+            "alpha": 7.3
           }
         ],
-        "cum_alpha": -62.1,
+        "cum_alpha": -61.6,
         "cagr": 7.0,
-        "bench_cagr": 13.4,
+        "bench_cagr": 13.3,
         "mdd": -20.5,
         "bench_mdd": -33.7,
         "sharpe": 0.76,
@@ -249,13 +249,13 @@
     },
     "QQQ": {
       "name": "纳斯达克 Nasdaq 100",
-      "date": "2026-12-11",
-      "price": 640.57,
-      "ma20": 651.37,
-      "ma50": 688.7,
-      "vix": 23.2,
-      "ret_5d": -2.11,
-      "ret_21d": -7.21,
+      "date": "2026-12-15",
+      "price": 634.35,
+      "ma20": 647.59,
+      "ma50": 683.9,
+      "vix": 25.2,
+      "ret_5d": -2.37,
+      "ret_21d": -6.7,
       "signal_fast": 0,
       "signal_slow": 0,
       "conditions": {
@@ -367,13 +367,13 @@
           {
             "year": 2026,
             "strategy": 15.7,
-            "benchmark": 4.6,
-            "alpha": 11.1
+            "benchmark": 3.6,
+            "alpha": 12.1
           }
         ],
-        "cum_alpha": -77.6,
+        "cum_alpha": -77.4,
         "cagr": 7.8,
-        "bench_cagr": 17.8,
+        "bench_cagr": 17.7,
         "mdd": -29.6,
         "bench_mdd": -35.1,
         "sharpe": 0.76,
@@ -480,13 +480,13 @@
           {
             "year": 2026,
             "strategy": 12.8,
-            "benchmark": 4.6,
-            "alpha": 8.1
+            "benchmark": 3.6,
+            "alpha": 9.1
           }
         ],
-        "cum_alpha": -74.5,
+        "cum_alpha": -74.3,
         "cagr": 8.6,
-        "bench_cagr": 17.8,
+        "bench_cagr": 17.7,
         "mdd": -21.3,
         "bench_mdd": -35.1,
         "sharpe": 0.76,
@@ -495,13 +495,13 @@
     },
     "DIA": {
       "name": "道琼斯 Dow Jones",
-      "date": "2026-12-11",
-      "price": 490.21,
-      "ma20": 503.56,
-      "ma50": 512.77,
-      "vix": 23.2,
-      "ret_5d": -3.42,
-      "ret_21d": -6.42,
+      "date": "2026-12-15",
+      "price": 481.41,
+      "ma20": 500.01,
+      "ma50": 511.66,
+      "vix": 25.2,
+      "ret_5d": -5.14,
+      "ret_21d": -7.88,
       "signal_fast": 0,
       "signal_slow": 0,
       "conditions": {
@@ -613,13 +613,13 @@
           {
             "year": 2026,
             "strategy": 0.6,
-            "benchmark": 3.3,
-            "alpha": -2.6
+            "benchmark": 1.4,
+            "alpha": -0.8
           }
         ],
-        "cum_alpha": -62.7,
+        "cum_alpha": -62.0,
         "cagr": 5.5,
-        "bench_cagr": 11.8,
+        "bench_cagr": 11.7,
         "mdd": -14.8,
         "bench_mdd": -36.7,
         "sharpe": 0.69,
@@ -726,13 +726,13 @@
           {
             "year": 2026,
             "strategy": 3.6,
-            "benchmark": 3.3,
-            "alpha": 0.3
+            "benchmark": 1.4,
+            "alpha": 2.2
           }
         ],
-        "cum_alpha": -67.0,
+        "cum_alpha": -66.4,
         "cagr": 4.7,
-        "bench_cagr": 11.8,
+        "bench_cagr": 11.7,
         "mdd": -18.5,
         "bench_mdd": -36.7,
         "sharpe": 0.54,
